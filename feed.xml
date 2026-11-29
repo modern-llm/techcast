@@ -13,7 +13,7 @@
       <link>https://modern-llm.github.io/techcast/feed.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Thu, 26 Nov 2026 10:09:24 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 06:14:11 +0000</lastBuildDate>
     <itunes:author>TechCast</itunes:author>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
@@ -21,14 +21,6 @@
     <itunes:image href="https://modern-llm.github.io/techcast/cover.png"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <item>
-      <title>The Notes Models Leave for Themselves</title>
-      <description>10 stories</description>
-      <guid isPermaLink="false">techcast-2026-09-18</guid>
-      <enclosure url="https://modern-llm.github.io/techcast/episodes/techcast-2026-09-18.mp3" length="9126065" type="audio/mpeg"/>
-      <pubDate>Fri, 18 Sep 2026 09:07:27 +0000</pubDate>
-      <itunes:duration>1520</itunes:duration>
-    </item>
     <item>
       <title>The Chatbot That Almost Boarded a Ship</title>
       <description>11 stories</description>
@@ -260,6 +252,14 @@
       <enclosure url="https://modern-llm.github.io/techcast/episodes/techcast-2026-11-26.mp3" length="6991435" type="audio/mpeg"/>
       <pubDate>Thu, 26 Nov 2026 10:09:24 +0000</pubDate>
       <itunes:duration>1165</itunes:duration>
+    </item>
+    <item>
+      <title>Nvidia Pauses Southeast Asia, and Proofs That Check Out Wrong</title>
+      <description>11 stories</description>
+      <guid isPermaLink="false">techcast-2026-11-28</guid>
+      <enclosure url="https://modern-llm.github.io/techcast/episodes/techcast-2026-11-28.mp3" length="6241193" type="audio/mpeg"/>
+      <pubDate>Sun, 29 Nov 2026 06:14:11 +0000</pubDate>
+      <itunes:duration>1040</itunes:duration>
     </item>
   </channel>
 </rss>
