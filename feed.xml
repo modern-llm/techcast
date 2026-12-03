@@ -13,7 +13,7 @@
       <link>https://modern-llm.github.io/techcast/feed.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 06:14:11 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 05:38:18 +0000</lastBuildDate>
     <itunes:author>TechCast</itunes:author>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
@@ -21,14 +21,6 @@
     <itunes:image href="https://modern-llm.github.io/techcast/cover.png"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <item>
-      <title>The Chatbot That Almost Boarded a Ship</title>
-      <description>11 stories</description>
-      <guid isPermaLink="false">techcast-2026-09-20</guid>
-      <enclosure url="https://modern-llm.github.io/techcast/episodes/techcast-2026-09-20.mp3" length="6677346" type="audio/mpeg"/>
-      <pubDate>Sun, 20 Sep 2026 17:59:30 +0000</pubDate>
-      <itunes:duration>1112</itunes:duration>
-    </item>
     <item>
       <title>The AI Force, the Infiltrator, and the Agent That Trusts Everything</title>
       <description>11 stories</description>
@@ -260,6 +252,14 @@
       <enclosure url="https://modern-llm.github.io/techcast/episodes/techcast-2026-11-28.mp3" length="6241193" type="audio/mpeg"/>
       <pubDate>Sun, 29 Nov 2026 06:14:11 +0000</pubDate>
       <itunes:duration>1040</itunes:duration>
+    </item>
+    <item>
+      <title>The Crack That Wasn't, and the Pause That Was</title>
+      <description>10 stories</description>
+      <guid isPermaLink="false">techcast-2026-12-02</guid>
+      <enclosure url="https://modern-llm.github.io/techcast/episodes/techcast-2026-12-02.mp3" length="6394682" type="audio/mpeg"/>
+      <pubDate>Thu, 03 Dec 2026 05:38:18 +0000</pubDate>
+      <itunes:duration>1065</itunes:duration>
     </item>
   </channel>
 </rss>
