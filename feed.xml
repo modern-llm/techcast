@@ -13,7 +13,7 @@
       <link>https://modern-llm.github.io/techcast/feed.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 05:38:18 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 10:18:28 +0000</lastBuildDate>
     <itunes:author>TechCast</itunes:author>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
@@ -21,14 +21,6 @@
     <itunes:image href="https://modern-llm.github.io/techcast/cover.png"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <item>
-      <title>The AI Force, the Infiltrator, and the Agent That Trusts Everything</title>
-      <description>11 stories</description>
-      <guid isPermaLink="false">techcast-2026-09-22</guid>
-      <enclosure url="https://modern-llm.github.io/techcast/episodes/techcast-2026-09-22.mp3" length="7399535" type="audio/mpeg"/>
-      <pubDate>Tue, 22 Sep 2026 09:07:59 +0000</pubDate>
-      <itunes:duration>1233</itunes:duration>
-    </item>
     <item>
       <title>Cheap Answers, and Who Checks Them</title>
       <description>8 stories</description>
@@ -260,6 +252,14 @@
       <enclosure url="https://modern-llm.github.io/techcast/episodes/techcast-2026-12-02.mp3" length="6394682" type="audio/mpeg"/>
       <pubDate>Thu, 03 Dec 2026 05:38:18 +0000</pubDate>
       <itunes:duration>1065</itunes:duration>
+    </item>
+    <item>
+      <title>Nvidia's Books, OpenAI's Flat Quarter, and a Math Result Worth Checking</title>
+      <description>8 stories</description>
+      <guid isPermaLink="false">techcast-2026-12-05</guid>
+      <enclosure url="https://modern-llm.github.io/techcast/episodes/techcast-2026-12-05.mp3" length="5356900" type="audio/mpeg"/>
+      <pubDate>Sat, 05 Dec 2026 10:18:28 +0000</pubDate>
+      <itunes:duration>892</itunes:duration>
     </item>
   </channel>
 </rss>
