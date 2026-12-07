@@ -13,7 +13,7 @@
       <link>https://modern-llm.github.io/techcast/feed.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 10:18:28 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 10:08:35 +0000</lastBuildDate>
     <itunes:author>TechCast</itunes:author>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
@@ -21,14 +21,6 @@
     <itunes:image href="https://modern-llm.github.io/techcast/cover.png"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <item>
-      <title>Cheap Answers, and Who Checks Them</title>
-      <description>8 stories</description>
-      <guid isPermaLink="false">techcast-2026-09-24</guid>
-      <enclosure url="https://modern-llm.github.io/techcast/episodes/techcast-2026-09-24.mp3" length="6795278" type="audio/mpeg"/>
-      <pubDate>Thu, 24 Sep 2026 10:01:09 +0000</pubDate>
-      <itunes:duration>1132</itunes:duration>
-    </item>
     <item>
       <title>Who Decides How Much AI Failure Is Acceptable</title>
       <description>8 stories</description>
@@ -260,6 +252,14 @@
       <enclosure url="https://modern-llm.github.io/techcast/episodes/techcast-2026-12-05.mp3" length="5356900" type="audio/mpeg"/>
       <pubDate>Sat, 05 Dec 2026 10:18:28 +0000</pubDate>
       <itunes:duration>892</itunes:duration>
+    </item>
+    <item>
+      <title>Quiet Rewrites: When the Model Changes Your Rules</title>
+      <description>8 stories</description>
+      <guid isPermaLink="false">techcast-2026-12-07</guid>
+      <enclosure url="https://modern-llm.github.io/techcast/episodes/techcast-2026-12-07.mp3" length="6261198" type="audio/mpeg"/>
+      <pubDate>Mon, 07 Dec 2026 10:08:35 +0000</pubDate>
+      <itunes:duration>1043</itunes:duration>
     </item>
   </channel>
 </rss>
