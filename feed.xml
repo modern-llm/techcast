@@ -13,7 +13,7 @@
       <link>https://modern-llm.github.io/techcast/feed.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 10:08:35 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 11:09:17 +0000</lastBuildDate>
     <itunes:author>TechCast</itunes:author>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
@@ -21,14 +21,6 @@
     <itunes:image href="https://modern-llm.github.io/techcast/cover.png"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <item>
-      <title>Who Decides How Much AI Failure Is Acceptable</title>
-      <description>8 stories</description>
-      <guid isPermaLink="false">techcast-2026-09-26</guid>
-      <enclosure url="https://modern-llm.github.io/techcast/episodes/techcast-2026-09-26.mp3" length="7072921" type="audio/mpeg"/>
-      <pubDate>Sat, 26 Sep 2026 09:09:46 +0000</pubDate>
-      <itunes:duration>1178</itunes:duration>
-    </item>
     <item>
       <title>Five Billion for a Buzz, and Who Keeps the AI Savings</title>
       <description>7 stories</description>
@@ -260,6 +252,14 @@
       <enclosure url="https://modern-llm.github.io/techcast/episodes/techcast-2026-12-07.mp3" length="6261198" type="audio/mpeg"/>
       <pubDate>Mon, 07 Dec 2026 10:08:35 +0000</pubDate>
       <itunes:duration>1043</itunes:duration>
+    </item>
+    <item>
+      <title>The Crypto Lockdown, China's Shortcut, and Who Approved the Books</title>
+      <description>8 stories</description>
+      <guid isPermaLink="false">techcast-2026-12-10</guid>
+      <enclosure url="https://modern-llm.github.io/techcast/episodes/techcast-2026-12-10.mp3" length="6231982" type="audio/mpeg"/>
+      <pubDate>Thu, 10 Dec 2026 11:09:17 +0000</pubDate>
+      <itunes:duration>1038</itunes:duration>
     </item>
   </channel>
 </rss>
