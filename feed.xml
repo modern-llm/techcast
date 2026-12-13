@@ -13,7 +13,7 @@
       <link>https://modern-llm.github.io/techcast/feed.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 11:09:17 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 07:02:32 +0000</lastBuildDate>
     <itunes:author>TechCast</itunes:author>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
@@ -21,14 +21,6 @@
     <itunes:image href="https://modern-llm.github.io/techcast/cover.png"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <item>
-      <title>Five Billion for a Buzz, and Who Keeps the AI Savings</title>
-      <description>7 stories</description>
-      <guid isPermaLink="false">techcast-2026-09-28</guid>
-      <enclosure url="https://modern-llm.github.io/techcast/episodes/techcast-2026-09-28.mp3" length="6764481" type="audio/mpeg"/>
-      <pubDate>Mon, 28 Sep 2026 09:10:05 +0000</pubDate>
-      <itunes:duration>1127</itunes:duration>
-    </item>
     <item>
       <title>The Model OpenAI Wouldn't Ship, and the Agents It Did</title>
       <description>11 stories</description>
@@ -260,6 +252,14 @@
       <enclosure url="https://modern-llm.github.io/techcast/episodes/techcast-2026-12-10.mp3" length="6231982" type="audio/mpeg"/>
       <pubDate>Thu, 10 Dec 2026 11:09:17 +0000</pubDate>
       <itunes:duration>1038</itunes:duration>
+    </item>
+    <item>
+      <title>Watch, Listen, and Pay Less: OpenAI's Astra, a Rough Week for Developer Security, and DeepSeek's Big Number</title>
+      <description>7 stories</description>
+      <guid isPermaLink="false">techcast-2026-12-12</guid>
+      <enclosure url="https://modern-llm.github.io/techcast/episodes/techcast-2026-12-12.mp3" length="6107176" type="audio/mpeg"/>
+      <pubDate>Sun, 13 Dec 2026 07:02:32 +0000</pubDate>
+      <itunes:duration>1017</itunes:duration>
     </item>
   </channel>
 </rss>
