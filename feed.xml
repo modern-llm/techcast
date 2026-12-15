@@ -13,7 +13,7 @@
       <link>https://modern-llm.github.io/techcast/feed.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 07:02:32 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 11:06:10 +0000</lastBuildDate>
     <itunes:author>TechCast</itunes:author>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
@@ -21,14 +21,6 @@
     <itunes:image href="https://modern-llm.github.io/techcast/cover.png"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <item>
-      <title>The Model OpenAI Wouldn't Ship, and the Agents It Did</title>
-      <description>11 stories</description>
-      <guid isPermaLink="false">techcast-2026-09-30</guid>
-      <enclosure url="https://modern-llm.github.io/techcast/episodes/techcast-2026-09-30.mp3" length="6937281" type="audio/mpeg"/>
-      <pubDate>Wed, 30 Sep 2026 09:10:29 +0000</pubDate>
-      <itunes:duration>1156</itunes:duration>
-    </item>
     <item>
       <title>TechCast Daily, October 02, 2026: Google's Gemini 4 Argon, Microsoft's Copilot Rethink, and Cheaper Coding Agents</title>
       <description>9 stories</description>
@@ -260,6 +252,14 @@
       <enclosure url="https://modern-llm.github.io/techcast/episodes/techcast-2026-12-12.mp3" length="6107176" type="audio/mpeg"/>
       <pubDate>Sun, 13 Dec 2026 07:02:32 +0000</pubDate>
       <itunes:duration>1017</itunes:duration>
+    </item>
+    <item>
+      <title>ChatGPT Takes the Wheel, Google's Free Agent, and the Airline Emails Worth Ten Million Dollars</title>
+      <description>8 stories</description>
+      <guid isPermaLink="false">techcast-2026-12-15</guid>
+      <enclosure url="https://modern-llm.github.io/techcast/episodes/techcast-2026-12-15.mp3" length="6008091" type="audio/mpeg"/>
+      <pubDate>Tue, 15 Dec 2026 11:06:10 +0000</pubDate>
+      <itunes:duration>1001</itunes:duration>
     </item>
   </channel>
 </rss>
