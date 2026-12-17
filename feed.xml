@@ -13,7 +13,7 @@
       <link>https://modern-llm.github.io/techcast/feed.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 11:06:10 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 10:08:16 +0000</lastBuildDate>
     <itunes:author>TechCast</itunes:author>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
@@ -21,14 +21,6 @@
     <itunes:image href="https://modern-llm.github.io/techcast/cover.png"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <item>
-      <title>TechCast Daily, October 02, 2026: Google's Gemini 4 Argon, Microsoft's Copilot Rethink, and Cheaper Coding Agents</title>
-      <description>9 stories</description>
-      <guid isPermaLink="false">techcast-2026-10-02</guid>
-      <enclosure url="https://modern-llm.github.io/techcast/episodes/techcast-2026-10-02.mp3" length="7065789" type="audio/mpeg"/>
-      <pubDate>Fri, 02 Oct 2026 09:09:10 +0000</pubDate>
-      <itunes:duration>1177</itunes:duration>
-    </item>
     <item>
       <title>Apple Tightens the Mac's Biggest Permission, an OpenAI Safety Author Quits, and AI Gets Renamed</title>
       <description>10 stories</description>
@@ -260,6 +252,14 @@
       <enclosure url="https://modern-llm.github.io/techcast/episodes/techcast-2026-12-15.mp3" length="6008091" type="audio/mpeg"/>
       <pubDate>Tue, 15 Dec 2026 11:06:10 +0000</pubDate>
       <itunes:duration>1001</itunes:duration>
+    </item>
+    <item>
+      <title>Google's Billion-Dollar Off Switch, Hackers Racing Patches, and OpenAI's November</title>
+      <description>7 stories</description>
+      <guid isPermaLink="false">techcast-2026-12-17</guid>
+      <enclosure url="https://modern-llm.github.io/techcast/episodes/techcast-2026-12-17.mp3" length="6330926" type="audio/mpeg"/>
+      <pubDate>Thu, 17 Dec 2026 10:08:16 +0000</pubDate>
+      <itunes:duration>1055</itunes:duration>
     </item>
   </channel>
 </rss>
