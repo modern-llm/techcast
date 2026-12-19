@@ -13,7 +13,7 @@
       <link>https://modern-llm.github.io/techcast/feed.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 10:08:16 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 10:07:28 +0000</lastBuildDate>
     <itunes:author>TechCast</itunes:author>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
@@ -21,14 +21,6 @@
     <itunes:image href="https://modern-llm.github.io/techcast/cover.png"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <item>
-      <title>Apple Tightens the Mac's Biggest Permission, an OpenAI Safety Author Quits, and AI Gets Renamed</title>
-      <description>10 stories</description>
-      <guid isPermaLink="false">techcast-2026-10-04</guid>
-      <enclosure url="https://modern-llm.github.io/techcast/episodes/techcast-2026-10-04.mp3" length="6995211" type="audio/mpeg"/>
-      <pubDate>Sun, 04 Oct 2026 09:10:16 +0000</pubDate>
-      <itunes:duration>1165</itunes:duration>
-    </item>
     <item>
       <title>Rogue Agents at Wikipedia, a Diary Sent to Police, and a Watermark You Can't See</title>
       <description>10 stories</description>
@@ -260,6 +252,14 @@
       <enclosure url="https://modern-llm.github.io/techcast/episodes/techcast-2026-12-17.mp3" length="6330926" type="audio/mpeg"/>
       <pubDate>Thu, 17 Dec 2026 10:08:16 +0000</pubDate>
       <itunes:duration>1055</itunes:duration>
+    </item>
+    <item>
+      <title>Deals in the Open, Claude's Biology Bounty, and a Model Frozen in 1999</title>
+      <description>8 stories</description>
+      <guid isPermaLink="false">techcast-2026-12-19</guid>
+      <enclosure url="https://modern-llm.github.io/techcast/episodes/techcast-2026-12-19.mp3" length="6202035" type="audio/mpeg"/>
+      <pubDate>Sat, 19 Dec 2026 10:07:28 +0000</pubDate>
+      <itunes:duration>1033</itunes:duration>
     </item>
   </channel>
 </rss>
