@@ -13,7 +13,7 @@
       <link>https://modern-llm.github.io/techcast/feed.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 10:07:28 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 10:09:39 +0000</lastBuildDate>
     <itunes:author>TechCast</itunes:author>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
@@ -21,14 +21,6 @@
     <itunes:image href="https://modern-llm.github.io/techcast/cover.png"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <item>
-      <title>Rogue Agents at Wikipedia, a Diary Sent to Police, and a Watermark You Can't See</title>
-      <description>10 stories</description>
-      <guid isPermaLink="false">techcast-2026-10-06</guid>
-      <enclosure url="https://modern-llm.github.io/techcast/episodes/techcast-2026-10-06.mp3" length="7000956" type="audio/mpeg"/>
-      <pubDate>Tue, 06 Oct 2026 09:10:18 +0000</pubDate>
-      <itunes:duration>1166</itunes:duration>
-    </item>
     <item>
       <title>GPT-6 Answers With Buttons, Copilot Gets Your Files, and AI Clones Adobe</title>
       <description>10 stories</description>
@@ -260,6 +252,14 @@
       <enclosure url="https://modern-llm.github.io/techcast/episodes/techcast-2026-12-19.mp3" length="6202035" type="audio/mpeg"/>
       <pubDate>Sat, 19 Dec 2026 10:07:28 +0000</pubDate>
       <itunes:duration>1033</itunes:duration>
+    </item>
+    <item>
+      <title>A Proof, a Daughter Model, and a License Against Claude</title>
+      <description>9 stories</description>
+      <guid isPermaLink="false">techcast-2026-12-21</guid>
+      <enclosure url="https://modern-llm.github.io/techcast/episodes/techcast-2026-12-21.mp3" length="6028068" type="audio/mpeg"/>
+      <pubDate>Mon, 21 Dec 2026 10:09:39 +0000</pubDate>
+      <itunes:duration>1004</itunes:duration>
     </item>
   </channel>
 </rss>
