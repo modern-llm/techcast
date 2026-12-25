@@ -13,7 +13,7 @@
       <link>https://modern-llm.github.io/techcast/feed.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 10:07:50 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 11:08:06 +0000</lastBuildDate>
     <itunes:author>TechCast</itunes:author>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
@@ -21,14 +21,6 @@
     <itunes:image href="https://modern-llm.github.io/techcast/cover.png"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <item>
-      <title>TechCast Daily, October 10, 2026: Cheap to Make, Hard to Check</title>
-      <description>8 stories</description>
-      <guid isPermaLink="false">techcast-2026-10-10</guid>
-      <enclosure url="https://modern-llm.github.io/techcast/episodes/techcast-2026-10-10.mp3" length="7016202" type="audio/mpeg"/>
-      <pubDate>Sat, 10 Oct 2026 09:10:41 +0000</pubDate>
-      <itunes:duration>1169</itunes:duration>
-    </item>
     <item>
       <title>Websites Push Back on AI Agents, and Meta Backs Down</title>
       <description>14 stories</description>
@@ -260,6 +252,14 @@
       <enclosure url="https://modern-llm.github.io/techcast/episodes/techcast-2026-12-23.mp3" length="6528510" type="audio/mpeg"/>
       <pubDate>Wed, 23 Dec 2026 10:07:50 +0000</pubDate>
       <itunes:duration>1088</itunes:duration>
+    </item>
+    <item>
+      <title>Altman Wants a Referee, and a Year-Old Backdoor in Linux</title>
+      <description>13 stories</description>
+      <guid isPermaLink="false">techcast-2026-12-25</guid>
+      <enclosure url="https://modern-llm.github.io/techcast/episodes/techcast-2026-12-25.mp3" length="6508453" type="audio/mpeg"/>
+      <pubDate>Fri, 25 Dec 2026 11:08:06 +0000</pubDate>
+      <itunes:duration>1084</itunes:duration>
     </item>
   </channel>
 </rss>
