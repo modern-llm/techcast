@@ -13,7 +13,7 @@
       <link>https://modern-llm.github.io/techcast/feed.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 10:08:14 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 10:07:35 +0000</lastBuildDate>
     <itunes:author>TechCast</itunes:author>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
@@ -21,14 +21,6 @@
     <itunes:image href="https://modern-llm.github.io/techcast/cover.png"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <item>
-      <title>AI Finds Old PHP Bugs, and the Web Scrambles to Patch</title>
-      <description>11 stories</description>
-      <guid isPermaLink="false">techcast-2026-10-22</guid>
-      <enclosure url="https://modern-llm.github.io/techcast/episodes/techcast-2026-10-22.mp3" length="7122465" type="audio/mpeg"/>
-      <pubDate>Thu, 22 Oct 2026 09:12:58 +0000</pubDate>
-      <itunes:duration>1187</itunes:duration>
-    </item>
     <item>
       <title>OpenAI Cuts Its Training Off From the Internet</title>
       <description>13 stories</description>
@@ -260,6 +252,14 @@
       <enclosure url="https://modern-llm.github.io/techcast/episodes/techcast-2026-12-30.mp3" length="6553673" type="audio/mpeg"/>
       <pubDate>Wed, 30 Dec 2026 10:08:14 +0000</pubDate>
       <itunes:duration>1092</itunes:duration>
+    </item>
+    <item>
+      <title>Off Should Mean Off: Leaky AI Apps, Grok 5, and Nvidia's Neoclouds</title>
+      <description>11 stories</description>
+      <guid isPermaLink="false">techcast-2027-01-01</guid>
+      <enclosure url="https://modern-llm.github.io/techcast/episodes/techcast-2027-01-01.mp3" length="6058463" type="audio/mpeg"/>
+      <pubDate>Fri, 01 Jan 2027 10:07:35 +0000</pubDate>
+      <itunes:duration>1009</itunes:duration>
     </item>
   </channel>
 </rss>
